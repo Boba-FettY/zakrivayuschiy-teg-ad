@@ -1,1 +1,26 @@
-/* В этом файле вы импортируете все шрифты для сайта. Один из них вариативный и требует особенной настройки */
+/* Локальные шрифты проекта. Inter подключён как вариативный. */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("./Inter-Variable.woff2") format("woff2 supports variations");
+}
+
+@supports not (font-variation-settings: normal) {
+  @font-face {
+    font-family: "Inter";
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url("./Inter-Variable.woff2") format("woff2-variations");
+  }
+}
+
+@font-face {
+  font-family: "PressStart2P";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./PressStart2P-Regular.woff") format("woff");
+}
