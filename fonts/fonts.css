@@ -2,20 +2,12 @@
 @font-face {
   font-family: "Inter";
   font-style: normal;
-  font-weight: 100 900;
+  font-weight: 400 785;
   font-display: swap;
-  src: url("./Inter-Variable.woff2") format("woff2 supports variations");
+  src: url("./Inter-Variable.woff2") format("woff2 supports variations"),
+       url("./Inter-Variable.woff2") format("woff2-variations");
 }
 
-@supports not (font-variation-settings: normal) {
-  @font-face {
-    font-family: "Inter";
-    font-style: normal;
-    font-weight: 100 900;
-    font-display: swap;
-    src: url("./Inter-Variable.woff2") format("woff2-variations");
-  }
-}
 
 @font-face {
   font-family: "PressStart2P";
